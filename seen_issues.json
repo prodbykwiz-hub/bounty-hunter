@@ -76,11 +76,6 @@
       "status": "spam",
       "url": "https://github.com/stellar/stellar-docs/issues/3206"
     },
-    "I_kwDOI9Wqc88AAAABc5gnxw": {
-      "at": "2026-11-06T00:59:42Z",
-      "status": "sent",
-      "url": "https://github.com/tenstorrent/tt-metal/issues/64575"
-    },
     "I_kwDOI9Wqc88AAAABdDodiA": {
       "at": "2026-11-06T15:04:27Z",
       "status": "sent",
@@ -150,11 +145,6 @@
       "at": "2026-11-06T16:55:16Z",
       "status": "spam",
       "url": "https://github.com/paraloom-labs/paraloom-core/issues/964"
-    },
-    "I_kwDOOJmM7M8AAAABZWA5SQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1193"
     },
     "I_kwDOOJmM7M8AAAABaWOI5Q": {
       "at": "2026-11-06T15:20:51Z",
@@ -815,31 +805,6 @@
       "at": "2026-11-06T12:51:18Z",
       "status": "spam",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/3471"
-    },
-    "I_kwDOSP_2Ts8AAAABZGK-kQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/3729"
-    },
-    "I_kwDOSP_2Ts8AAAABZGK4lg": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/3726"
-    },
-    "I_kwDOSP_2Ts8AAAABZGK6kQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/3727"
-    },
-    "I_kwDOSP_2Ts8AAAABZGK8gw": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/3728"
-    },
-    "I_kwDOSP_2Ts8AAAABZGLA2Q": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/3730"
     },
     "I_kwDOSP_2Ts8AAAABbMdLuQ": {
       "at": "2026-11-06T15:04:24Z",
@@ -1986,11 +1951,6 @@
       "status": "spam",
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1316"
     },
-    "I_kwDOSScoo88AAAABZMhuBA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1326"
-    },
     "I_kwDOSScoo88AAAABaJ56tA": {
       "at": "2026-11-06T15:20:51Z",
       "status": "spam",
@@ -2716,51 +2676,6 @@
       "status": "spam",
       "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1630"
     },
-    "I_kwDOSmCMss8AAAABZACcdw": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1636"
-    },
-    "I_kwDOSmCMss8AAAABZDpR0Q": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1639"
-    },
-    "I_kwDOSmCMss8AAAABZIqS1g": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1640"
-    },
-    "I_kwDOSmCMss8AAAABZMcVNQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1641"
-    },
-    "I_kwDOSmCMss8AAAABZPaS2Q": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1642"
-    },
-    "I_kwDOSmCMss8AAAABZSB_TQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1643"
-    },
-    "I_kwDOSmCMss8AAAABZVaqGQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1644"
-    },
-    "I_kwDOSmCMss8AAAABZZ9KAA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1645"
-    },
-    "I_kwDOSmCMss8AAAABZdmG_g": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1646"
-    },
     "I_kwDOSmCMss8AAAABa2crig": {
       "at": "2026-11-06T07:45:58Z",
       "status": "spam",
@@ -2880,11 +2795,6 @@
       "at": "2026-11-06T14:49:10Z",
       "status": "spam",
       "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1711"
-    },
-    "I_kwDOSmCMss8AAAABc3M3LQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1730"
     },
     "I_kwDOSmCMss8AAAABc6ZoTQ": {
       "at": "2026-11-06T07:45:58Z",
@@ -3806,11 +3716,6 @@
       "status": "spam",
       "url": "https://github.com/freedom-winds/BountyScout/issues/1264"
     },
-    "I_kwDOTOXMzs8AAAABY-kW3A": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1297"
-    },
     "I_kwDOTOXMzs8AAAABY1Qezw": {
       "at": "2026-11-06T16:08:43Z",
       "status": "spam",
@@ -3915,51 +3820,6 @@
       "at": "2026-11-06T16:08:43Z",
       "status": "spam",
       "url": "https://github.com/freedom-winds/BountyScout/issues/1292"
-    },
-    "I_kwDOTOXMzs8AAAABZB8B2g": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1298"
-    },
-    "I_kwDOTOXMzs8AAAABZHOhuA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1299"
-    },
-    "I_kwDOTOXMzs8AAAABZLv9ZA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1300"
-    },
-    "I_kwDOTOXMzs8AAAABZOySkg": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1301"
-    },
-    "I_kwDOTOXMzs8AAAABZQmP0g": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1302"
-    },
-    "I_kwDOTOXMzs8AAAABZTw9pw": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1303"
-    },
-    "I_kwDOTOXMzs8AAAABZX7zMg": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1304"
-    },
-    "I_kwDOTOXMzs8AAAABZclqhQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1305"
-    },
-    "I_kwDOTOXMzs8AAAABZfKq6g": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1306"
     },
     "I_kwDOTOXMzs8AAAABa2OD5A": {
       "at": "2026-11-06T07:45:58Z",
@@ -4080,11 +3940,6 @@
       "at": "2026-11-06T14:49:10Z",
       "status": "spam",
       "url": "https://github.com/freedom-winds/BountyScout/issues/1365"
-    },
-    "I_kwDOTOXMzs8AAAABc5l53Q": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1383"
     },
     "I_kwDOTOXMzs8AAAABc9whOw": {
       "at": "2026-11-06T07:45:58Z",
@@ -5616,31 +5471,6 @@
       "status": "spam",
       "url": "https://github.com/killerboyyy777/Machine-Learning-mmo/issues/1195"
     },
-    "I_kwDOUf2rqc8AAAABZSh0aw": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/abdulsalam-create/bounty-watch/issues/158"
-    },
-    "I_kwDOUf2rqc8AAAABZXR0jA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/abdulsalam-create/bounty-watch/issues/160"
-    },
-    "I_kwDOUf2rqc8AAAABZXRzfA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/abdulsalam-create/bounty-watch/issues/159"
-    },
-    "I_kwDOUf2rqc8AAAABZcJ3sQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/abdulsalam-create/bounty-watch/issues/162"
-    },
-    "I_kwDOUf2rqc8AAAABZfgmhg": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/abdulsalam-create/bounty-watch/issues/163"
-    },
     "I_kwDOUf2rqc8AAAABa5r5lw": {
       "at": "2026-11-06T07:45:58Z",
       "status": "spam",
@@ -6276,11 +6106,6 @@
       "status": "spam",
       "url": "https://github.com/habibdxb01/bounty-watcher/issues/5"
     },
-    "I_kwDOVIVnw88AAAABZIu7NA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/habibdxb01/bounty-watcher/issues/8"
-    },
     "I_kwDOVIssjs8AAAABXFNLnw": {
       "at": "2026-11-06T13:29:24Z",
       "status": "spam",
@@ -6421,11 +6246,6 @@
       "status": "spam",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/73"
     },
-    "I_kwDOVQTjZc8AAAABZejL-Q": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Ledgercorp/BountyForge/issues/3"
-    },
     "I_kwDOVRWSa88AAAABbRd1mA": {
       "at": "2026-11-06T14:49:10Z",
       "status": "spam",
@@ -6475,16 +6295,6 @@
       "at": "2026-11-20T00:09:54Z",
       "status": "spam",
       "url": "https://github.com/Pranavdeshmukhhh/HackRadar-AI/issues/194"
-    },
-    "I_kwDOVUYmlM8AAAABZZY2Sg": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Rohank143/BountyScout/issues/1"
-    },
-    "I_kwDOVUYmlM8AAAABZdn9jQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Rohank143/BountyScout/issues/2"
     },
     "I_kwDOVUYmlM8AAAABa5MI2g": {
       "at": "2026-11-06T07:45:58Z",
@@ -6605,11 +6415,6 @@
       "at": "2026-11-06T14:49:10Z",
       "status": "spam",
       "url": "https://github.com/Rohank143/BountyScout/issues/52"
-    },
-    "I_kwDOVUYmlM8AAAABc5FnmQ": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Rohank143/BountyScout/issues/69"
     },
     "I_kwDOVUYmlM8AAAABc87Gkg": {
       "at": "2026-11-06T07:45:58Z",
@@ -7320,11 +7125,6 @@
       "at": "2026-11-06T12:51:18Z",
       "status": "spam",
       "url": "https://github.com/IES-BoilerRoom/asyncpg-savepoint-harness/issues/2"
-    },
-    "I_kwDOVkhwYM8AAAABc4PmbA": {
-      "at": "2026-11-06T00:59:40Z",
-      "status": "spam",
-      "url": "https://github.com/Flow-Pulse/FlowPulse/issues/3"
     },
     "I_kwDOVkr8hs8AAAABc6890Q": {
       "at": "2026-11-06T07:45:58Z",
