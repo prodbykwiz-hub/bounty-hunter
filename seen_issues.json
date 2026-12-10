@@ -6621,11 +6621,6 @@
       "status": "sent",
       "url": "https://www.freelancer.com/projects/automation/Automated-Daily-View-Bot"
     },
-    "fl:40808796": {
-      "at": "2026-11-08T17:24:14Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/ableton/Minimal-Techno-Drum-Pattern-Creation"
-    },
     "fl:40808865": {
       "at": "2026-11-08T18:57:26Z",
       "status": "sent",
@@ -7885,6 +7880,11 @@
       "at": "2026-12-10T16:39:12Z",
       "status": "sent",
       "url": "https://www.freelancer.com/projects/structural-engineering/Steel-Fabrication-FEA-Eurocode"
+    },
+    "fl:40860237": {
+      "at": "2026-12-10T17:24:44Z",
+      "status": "sent",
+      "url": "https://www.freelancer.com/projects/api-integration/Telegram-Swiggy-Food-Ordering-Bot"
     },
     "st:15ec1b70-443d-4ac3-8b69-786368c7c48e": {
       "at": "2026-11-12T16:34:46Z",
