@@ -6646,11 +6646,6 @@
       "status": "sent",
       "url": "https://www.freelancer.com/projects/automation/Automated-Daily-View-Bot"
     },
-    "fl:40808751": {
-      "at": "2026-11-08T16:38:18Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/malware-removal/Optimize-Windows-Recover-Contacts"
-    },
     "fl:40808756": {
       "at": "2026-11-08T16:53:51Z",
       "status": "sent",
@@ -7915,6 +7910,11 @@
       "at": "2026-12-10T04:16:41Z",
       "status": "sent",
       "url": "https://www.freelancer.com/projects/debian/Build-Ungoogled-Chromium-for-ARMHF"
+    },
+    "fl:40860161": {
+      "at": "2026-12-10T16:39:12Z",
+      "status": "sent",
+      "url": "https://www.freelancer.com/projects/structural-engineering/Steel-Fabrication-FEA-Eurocode"
     },
     "st:15ec1b70-443d-4ac3-8b69-786368c7c48e": {
       "at": "2026-11-12T16:34:46Z",
