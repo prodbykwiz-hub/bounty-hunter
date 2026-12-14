@@ -46,6 +46,21 @@
       "status": "spam",
       "url": "https://github.com/paraspell/xcm-tools/issues/2702"
     },
+    "I_kwDOH7RO0c8AAAABoPJNWQ": {
+      "at": "2026-12-14T08:05:37Z",
+      "status": "spam",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2805"
+    },
+    "I_kwDOH7RO0c8AAAABoPJO9Q": {
+      "at": "2026-12-14T08:05:37Z",
+      "status": "spam",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2806"
+    },
+    "I_kwDOH7RO0c8AAAABoPJQjQ": {
+      "at": "2026-12-14T08:05:37Z",
+      "status": "spam",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2807"
+    },
     "I_kwDOHqjyxs8AAAABmRP8mQ": {
       "at": "2026-12-08T05:21:34Z",
       "status": "spam",
@@ -2041,11 +2056,6 @@
       "status": "spam",
       "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1759"
     },
-    "I_kwDOSmCMss8AAAABeexdfQ": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1754"
-    },
     "I_kwDOSmCMss8AAAABek0Xcw": {
       "at": "2026-11-12T16:34:39Z",
       "status": "spam",
@@ -2531,36 +2541,6 @@
       "status": "queued",
       "url": "https://github.com/blitzcrieg1/agentmetry/issues/454"
     },
-    "I_kwDOTNSX1c8AAAABee54Pw": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/MergeFi/backend/issues/777"
-    },
-    "I_kwDOTNSX1c8AAAABee55xw": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/MergeFi/backend/issues/778"
-    },
-    "I_kwDOTNSX1c8AAAABee5m8Q": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/MergeFi/backend/issues/763"
-    },
-    "I_kwDOTNSX1c8AAAABee6Emw": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/MergeFi/backend/issues/787"
-    },
-    "I_kwDOTNSX1c8AAAABee6Ohg": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/MergeFi/backend/issues/794"
-    },
-    "I_kwDOTNSX1c8AAAABee6PzA": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/MergeFi/backend/issues/795"
-    },
     "I_kwDOTNSX1c8AAAABnTER5A": {
       "at": "2026-12-10T22:56:08Z",
       "status": "spam",
@@ -2580,11 +2560,6 @@
       "at": "2026-11-13T10:30:10Z",
       "status": "spam",
       "url": "https://github.com/freedom-winds/BountyScout/issues/1411"
-    },
-    "I_kwDOTOXMzs8AAAABegYhaw": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1407"
     },
     "I_kwDOTOXMzs8AAAABenWpWw": {
       "at": "2026-11-12T16:34:39Z",
@@ -4051,11 +4026,6 @@
       "status": "spam",
       "url": "https://github.com/Rohank143/BountyScout/issues/101"
     },
-    "I_kwDOVUYmlM8AAAABeey_Ig": {
-      "at": "2026-11-12T07:58:12Z",
-      "status": "spam",
-      "url": "https://github.com/Rohank143/BountyScout/issues/96"
-    },
     "I_kwDOVUYmlM8AAAABek23xw": {
       "at": "2026-11-12T16:34:39Z",
       "status": "spam",
@@ -4815,6 +4785,11 @@
       "at": "2026-12-07T23:32:58Z",
       "status": "spam",
       "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/51"
+    },
+    "I_kwDOVsItIc8AAAABoPQIyw": {
+      "at": "2026-12-14T08:05:37Z",
+      "status": "spam",
+      "url": "https://github.com/agentoprimus/agent-economy-index/issues/1"
     },
     "I_kwDOVsTw3s8AAAABhUeMLw": {
       "at": "2026-11-21T16:06:27Z",
@@ -5695,16 +5670,6 @@
       "at": "2026-11-15T16:18:26Z",
       "status": "sent",
       "url": "https://www.freelancer.com/projects/software-development/Pakistani-Iranian-Software-Developers"
-    },
-    "fl:40814406": {
-      "at": "2026-11-12T07:58:19Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/network-engineer/Site-Laptop-Security-Hardening"
-    },
-    "fl:40814434": {
-      "at": "2026-11-12T07:58:18Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/data-analytics/Ecommerce-Sales-Retail"
     },
     "fl:40815221": {
       "at": "2026-11-12T16:34:48Z",
