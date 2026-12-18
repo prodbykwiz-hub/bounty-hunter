@@ -631,11 +631,6 @@
       "status": "spam",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/5119"
     },
-    "I_kwDOSP_2Ts8AAAABfvzxlA": {
-      "at": "2026-11-16T16:17:14Z",
-      "status": "spam",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5117"
-    },
     "I_kwDOSP_2Ts8AAAABfwAHcA": {
       "at": "2026-11-16T16:41:39Z",
       "status": "spam",
@@ -3115,6 +3110,11 @@
       "at": "2026-12-18T12:09:08Z",
       "status": "queued",
       "url": "https://github.com/sybil-solutions/local-ai-registry/issues/736"
+    },
+    "I_kwDOUE51Ls8AAAABp5HShg": {
+      "at": "2026-12-18T16:26:21Z",
+      "status": "queued",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/739"
     },
     "I_kwDOUFdKjc8AAAABi-G1Rg": {
       "at": "2026-11-27T07:19:49Z",
