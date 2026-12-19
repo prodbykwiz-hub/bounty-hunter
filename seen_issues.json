@@ -581,11 +581,6 @@
       "status": "spam",
       "url": "https://github.com/ditto-assistant/ditto-subnet/issues/3672"
     },
-    "I_kwDOSP_2Ts8AAAABf6t8Ig": {
-      "at": "2026-11-17T04:05:24Z",
-      "status": "spam",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5156"
-    },
     "I_kwDOSP_2Ts8AAAABf81u6Q": {
       "at": "2026-11-17T07:06:25Z",
       "status": "spam",
@@ -7135,6 +7130,11 @@
       "at": "2026-12-18T11:38:51Z",
       "status": "sent",
       "url": "https://www.freelancer.com/projects/rust/AeroFS-Feasibility-Kernel-Architecture"
+    },
+    "fl:40873826": {
+      "at": "2026-12-19T04:20:01Z",
+      "status": "sent",
+      "url": "https://www.freelancer.com/projects/embedded-systems/Program-Electronic-Device"
     },
     "fl:40873932": {
       "at": "2026-12-18T17:57:29Z",
