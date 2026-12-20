@@ -17,6 +17,8 @@ from agent.gist_state import GistState
 from agent.config import AgentConfig, ConfigError
 from agent.gemini import Gemini, GeminiError
 from agent.github import AccountMismatch, GhError, GitHub
+from agent.superteam_agent import SuperteamAgent, SuperteamAgentError
+from agent import superteam_agent
 from agent.writer import ClaudeWriter, Writer
 from agent.state import (
     ACTIVE_STAGES, AWAITING_POST, DRAFTING, DROPPED, POSTED, PR_OPENED, REVIEW, WORKING, Task, TaskStore,
@@ -73,6 +75,8 @@ class App:
         self.claude = claude or coder.ClaudeCoder(cfg.claude_bin, cfg.claude_model, cfg.coder_timeout)
         self.gh = gh
         self.store = store
+        self.superteam = (SuperteamAgent(cfg.superteam_agent_key)
+                          if cfg.superteam_agent_key and cfg.superteam_telegram else None)
         self.started = time.monotonic()
         self.callbacks: dict[str, Callable[[str], None]] = {
             "take": self.on_take,
@@ -515,12 +519,75 @@ class App:
         self.on_take(key)
         return True
 
+    def superteam_auto(self, now: datetime | None = None) -> int:
+        """Сам отправляет заявки на проекты Superteam, где агентам разрешено. Возвращает число отправленных."""
+        if self.superteam is None:
+            return 0
+        now = now or datetime.now(timezone.utc)
+        day = int(now.strftime("%Y%m%d"))
+        if self.store.stats.get("st_day") != day:
+            self.store.stats["st_day"] = day
+            self.store.stats["st_today"] = 0
+            self.store.save()
+        sent = 0
+        for item in self.superteam.live_projects():
+            if self.store.stats.get("st_today", 0) >= self.cfg.superteam_max_per_day:
+                break
+            key = f"st:{item.get('id')}"
+            if not item.get("id") or not item.get("slug") or self.store.get(key):
+                continue  # уже отправляли или решили не отправлять
+            if gigs.off_topic(str(item.get("title") or ""), superteam_agent.skill_names(item)):
+                continue
+            detail = self.superteam.details(str(item["slug"]))
+            task = Task(key=key, repo=gigs.PLATFORM_NAMES["st"], number=0, title=str(detail.get("title") or ""),
+                        url=superteam_agent.listing_url(detail), kind="gig", stage=DROPPED)
+            style = prompts.load_style(self.cfg.style_file)
+            profile = prompts.load_style(self.cfg.gig_profile_file)
+            try:
+                data = self.gemini.json(prompts.superteam_system(style, profile),
+                                        prompts.gig_prompt(superteam_agent.to_prompt_detail(detail), []))
+            except GeminiError as exc:
+                log.warning("Superteam: не написал заявку на %s: %s", task.url, exc)
+                return sent  # Gemini недоступен: задачу не запоминаем, попробуем в следующий раз
+            self._count_text()
+            answers = data.get("answers") if isinstance(data.get("answers"), list) else []
+            body, reason = superteam_agent.build_submission(detail, str(data.get("pitch") or ""), answers,
+                                                            self.cfg.superteam_telegram)
+            task.draft = clean_draft(str(data.get("pitch") or ""))
+            if body is None:
+                # Отказ запоминаем, чтобы не тратить Gemini на этот заказ каждые 5 минут.
+                self.store.put(task)
+                self.bot.send(f"✋ не отправил заявку на {issue_link(task)} · {esc(superteam_agent.budget(detail))}: {esc(reason)}"
+                              f"\n<blockquote>{esc(task.draft)}</blockquote>\n<i>можешь дописать и отправить сам</i>")
+                continue
+            try:
+                self.superteam.submit(body)
+            except SuperteamAgentError as exc:
+                if exc.status == 429:
+                    log.warning("Superteam: лимит заявок, продолжу позже")
+                    return sent
+                self.store.put(task)  # отказ площадки не повторяем вслепую
+                self.bot.send(f"❌ Superteam не принял заявку на {issue_link(task)}: <code>{esc(str(exc)[:300])}</code>")
+                continue
+            task.posted_at = utc_now()
+            self.store.put(task)
+            self.store.stats["st_today"] = self.store.stats.get("st_today", 0) + 1
+            self.store.bump("st_auto_sent")
+            sent += 1
+            self.bot.send(f"📨 заявка на {issue_link(task)} · {esc(superteam_agent.budget(detail))} отправлена"
+                          f"\n<blockquote>{esc(task.draft)}</blockquote>")
+        return sent
+
     def watch(self) -> None:
         self.expire_gig_drafts()
         try:
             self.auto_pick()
         except (GhError, TelegramError, ValueError) as exc:
             log.warning("Авто: очередь сканера не прочитана: %s", exc)
+        try:
+            self.superteam_auto()
+        except (SuperteamAgentError, TelegramError) as exc:
+            log.warning("Superteam: %s", exc)
         for task in self.store.by_stage(POSTED):
             try:
                 self.check_task(task)

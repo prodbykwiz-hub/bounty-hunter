@@ -51,6 +51,11 @@ services:
       # Сам берёт задачи, отправляет отклик и открывает PR; тебе только уведомления.
       - key: AUTO_MODE
         value: "true"
+      # Автозаявки Superteam через Agent API (см. README). Пусто — выключено.
+      - key: SUPERTEAM_AGENT_KEY
+        sync: false
+      - key: SUPERTEAM_TELEGRAM
+        sync: false
       # Ежедневный отчёт в 06:00 UTC (09:00 МСК)
       - key: REPORT_HOUR
         value: "6"

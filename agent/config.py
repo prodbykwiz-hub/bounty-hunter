@@ -29,7 +29,8 @@ def load_dotenv(path: Path) -> None:
         os.environ.setdefault(key, value)
 
 
-SECRET_ENV = ("GH_TOKEN", "GITHUB_TOKEN", "CLAUDE_CODE_OAUTH_TOKEN", "TG_BOT_TOKEN", "GEMINI_API_KEY")
+SECRET_ENV = ("GH_TOKEN", "GITHUB_TOKEN", "CLAUDE_CODE_OAUTH_TOKEN", "TG_BOT_TOKEN", "GEMINI_API_KEY",
+              "SUPERTEAM_AGENT_KEY")
 
 
 def _env(name: str, default: str = "") -> str:
@@ -89,6 +90,11 @@ class AgentConfig:
     auto_max_active: int = 5
     # Факты о себе для откликов на заказы Freelancer/Superteam.
     gig_profile_file: Path = PROJECT_ROOT / "agent" / "gig_profile.md"
+    # Superteam Earn Agent API: автозаявки на проекты, где площадка разрешила агентов.
+    # Без ключа или без Telegram (его требует заявка на проект) — выключено.
+    superteam_agent_key: str = ""
+    superteam_telegram: str = ""
+    superteam_max_per_day: int = 2
 
     @classmethod
     def from_env(cls) -> AgentConfig:
@@ -156,4 +162,7 @@ class AgentConfig:
             auto_max_offers_per_day=_env_int("AUTO_MAX_OFFERS_PER_DAY", 3, minimum=1),
             auto_max_active=_env_int("AUTO_MAX_ACTIVE", 5, minimum=1),
             gig_profile_file=Path(_env("GIG_PROFILE_FILE", str(PROJECT_ROOT / "agent" / "gig_profile.md"))),
+            superteam_agent_key=_env("SUPERTEAM_AGENT_KEY"),
+            superteam_telegram=_env("SUPERTEAM_TELEGRAM"),
+            superteam_max_per_day=_env_int("SUPERTEAM_MAX_PER_DAY", 2, minimum=1),
         )

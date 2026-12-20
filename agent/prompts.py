@@ -113,6 +113,17 @@ def gig_system(style: str, profile: str) -> str:
     )
 
 
+def superteam_system(style: str, profile: str) -> str:
+    """Те же правила, что у gig_system, но заявка уходит автоматически и ответ — JSON."""
+    return gig_system(style, profile) + (
+        "\n\noverride: this application is submitted automatically, nobody edits it before sending. "
+        "keep every rule above, including the [placeholder] rule: a placeholder blocks the send, "
+        "so use one instead of guessing. return a JSON object and nothing else: "
+        '{"pitch": "<the proposal text>", "answers": ["<answer to question 1>", ...]} '
+        "with exactly one answer per form question, in order (an empty list if there are no questions)."
+    )
+
+
 def gig_prompt(detail: dict[str, Any], instructions: list[str]) -> str:
     parts = [
         f"platform: {detail['platform']}",

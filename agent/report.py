@@ -79,6 +79,8 @@ def build(tasks: list[Task], stats: dict[str, int], scan: dict[str, int] | None,
     gig_drafts, gig_sent = stats.get("gig_drafts", 0), stats.get("gig_sent", 0)
     if gig_drafts or gig_sent:
         lines.append(f"• заказы: черновиков откликов {gig_drafts}, ты отправил {gig_sent}")
+    if stats.get("st_auto_sent"):
+        lines.append(f"• superteam: агент сам отправил заявок {stats['st_auto_sent']}")
 
     gemini, claude = stats.get("texts_gemini", 0), stats.get("texts_claude", 0)
     if gemini or claude:
