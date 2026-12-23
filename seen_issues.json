@@ -2181,11 +2181,6 @@
       "status": "spam",
       "url": "https://github.com/freedom-winds/BountyScout/issues/1449"
     },
-    "I_kwDOTOXMzs8AAAABhP9HAA": {
-      "at": "2026-11-21T08:15:57Z",
-      "status": "spam",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1440"
-    },
     "I_kwDOTOXMzs8AAAABhUknuQ": {
       "at": "2026-11-21T16:06:27Z",
       "status": "spam",
@@ -2595,6 +2590,11 @@
       "at": "2026-12-23T01:15:29Z",
       "status": "spam",
       "url": "https://github.com/freedom-winds/BountyScout/issues/1527"
+    },
+    "I_kwDOTOXMzs8AAAABrcMrxQ": {
+      "at": "2026-12-23T08:21:12Z",
+      "status": "spam",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1528"
     },
     "I_kwDOTOwuKc8AAAABhSFKzA": {
       "at": "2026-11-21T12:18:45Z",
@@ -5140,6 +5140,11 @@
       "at": "2026-12-21T08:24:00Z",
       "status": "spam",
       "url": "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/17"
+    },
+    "I_kwDOWIopNM8AAAABrcHuvw": {
+      "at": "2026-12-23T08:21:12Z",
+      "status": "spam",
+      "url": "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/19"
     },
     "I_kwDOWK9xeM8AAAABoBIdDQ": {
       "at": "2026-12-13T12:56:17Z",
