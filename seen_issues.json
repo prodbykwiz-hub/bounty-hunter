@@ -1,6 +1,11 @@
 {
   "version": 1,
   "issues": {
+    "I_kwDOACTItM8AAAABroZMag": {
+      "at": "2026-12-23T17:29:20Z",
+      "status": "queued",
+      "url": "https://github.com/urllib3/urllib3/issues/5486"
+    },
     "I_kwDOD9docc8AAAABkydiYw": {
       "at": "2026-12-03T08:21:12Z",
       "status": "spam",
@@ -385,6 +390,11 @@
       "at": "2026-12-23T15:42:54Z",
       "status": "queued",
       "url": "https://github.com/NoFxAiOS/nofx/issues/1735"
+    },
+    "I_kwDOQKjGbs8AAAABroVKAw": {
+      "at": "2026-12-23T17:29:20Z",
+      "status": "queued",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1737"
     },
     "I_kwDOQR4jfM8AAAABkrGUGQ": {
       "at": "2026-12-02T22:44:52Z",
@@ -1595,11 +1605,6 @@
       "at": "2026-11-23T21:08:13Z",
       "status": "spam",
       "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1799"
-    },
-    "I_kwDOSmCMss8AAAABhVUJCA": {
-      "at": "2026-11-21T17:22:21Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1791"
     },
     "I_kwDOSmCMss8AAAABhYtKUA": {
       "at": "2026-11-21T23:10:58Z",
@@ -3420,11 +3425,6 @@
       "at": "2026-11-23T21:08:13Z",
       "status": "spam",
       "url": "https://github.com/Rohank143/BountyScout/issues/140"
-    },
-    "I_kwDOVUYmlM8AAAABhVVjAg": {
-      "at": "2026-11-21T17:22:21Z",
-      "status": "spam",
-      "url": "https://github.com/Rohank143/BountyScout/issues/133"
     },
     "I_kwDOVUYmlM8AAAABhYuIag": {
       "at": "2026-11-21T23:10:58Z",
