@@ -1,6 +1,11 @@
 {
   "version": 1,
   "issues": {
+    "I_kwDOAASmZ88AAAABsPMu1Q": {
+      "at": "2026-12-25T05:16:05Z",
+      "status": "queued",
+      "url": "https://github.com/gbdev/rgbds/issues/2294"
+    },
     "I_kwDOACTItM8AAAABr4651Q": {
       "at": "2026-12-24T07:56:31Z",
       "status": "queued",
