@@ -151,6 +151,11 @@
       "status": "spam",
       "url": "https://github.com/paritytech/polkadot-sdk/issues/14006"
     },
+    "I_kwDOKu2F588AAAABsdQWtQ": {
+      "at": "2026-12-25T21:32:10Z",
+      "status": "queued",
+      "url": "https://github.com/CapSoftware/Cap/issues/6423"
+    },
     "I_kwDOLPS7v88AAAABkzNR6Q": {
       "at": "2026-12-03T09:06:26Z",
       "status": "spam",
@@ -1496,11 +1501,6 @@
       "status": "spam",
       "url": "https://github.com/Twigpine/node/issues/886"
     },
-    "I_kwDOSScoo88AAAABh4pObg": {
-      "at": "2026-11-23T21:23:11Z",
-      "status": "spam",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1440"
-    },
     "I_kwDOSScoo88AAAABh_Aj0A": {
       "at": "2026-11-24T06:10:09Z",
       "status": "spam",
@@ -1800,11 +1800,6 @@
       "at": "2026-11-24T05:27:28Z",
       "status": "spam",
       "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1800"
-    },
-    "I_kwDOSmCMss8AAAABh4ZeSQ": {
-      "at": "2026-11-23T21:08:13Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1799"
     },
     "I_kwDOSmCMss8AAAABi-SjwQ": {
       "at": "2026-11-27T07:36:04Z",
@@ -3385,11 +3380,6 @@
       "at": "2026-11-24T05:27:28Z",
       "status": "spam",
       "url": "https://github.com/Rohank143/BountyScout/issues/142"
-    },
-    "I_kwDOVUYmlM8AAAABh4bSoA": {
-      "at": "2026-11-23T21:08:13Z",
-      "status": "spam",
-      "url": "https://github.com/Rohank143/BountyScout/issues/140"
     },
     "I_kwDOVUYmlM8AAAABi-Z9xw": {
       "at": "2026-11-27T07:50:08Z",
@@ -5430,6 +5420,11 @@
       "at": "2026-12-25T20:46:24Z",
       "status": "spam",
       "url": "https://github.com/Bx1-dev/bounty-board/issues/119"
+    },
+    "I_kwDOWVFxUs8AAAABsdQddQ": {
+      "at": "2026-12-25T21:32:06Z",
+      "status": "spam",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/121"
     },
     "I_kwDOWWUb7M8AAAABpQW-CA": {
       "at": "2026-12-16T21:49:41Z",
