@@ -211,10 +211,20 @@
       "status": "queued",
       "url": "https://github.com/BasedHardware/omi/issues/30404"
     },
+    "I_kwDONIn9t88AAAABs_pvUA": {
+      "at": "2026-12-27T18:02:39Z",
+      "status": "queued",
+      "url": "https://github.com/browser-use/browser-use/issues/6854"
+    },
     "I_kwDONfF0is8AAAABs2xfvA": {
       "at": "2026-12-27T06:50:55Z",
       "status": "queued",
       "url": "https://github.com/lastmile-ai/mcp-agent/issues/880"
+    },
+    "I_kwDONfF0is8AAAABs_pELg": {
+      "at": "2026-12-27T18:02:39Z",
+      "status": "queued",
+      "url": "https://github.com/lastmile-ai/mcp-agent/issues/889"
     },
     "I_kwDONqlRMs8AAAABlV9e-g": {
       "at": "2026-12-04T20:54:56Z",
@@ -975,6 +985,11 @@
       "at": "2026-12-23T02:16:24Z",
       "status": "queued",
       "url": "https://github.com/chunxiaoxx/nautilus-compass/issues/71"
+    },
+    "I_kwDOSOKXHc8AAAABs_uDxA": {
+      "at": "2026-12-27T18:02:39Z",
+      "status": "queued",
+      "url": "https://github.com/chunxiaoxx/nautilus-compass/issues/72"
     },
     "I_kwDOSP5gLs8AAAABkbPzdg": {
       "at": "2026-12-02T07:36:52Z",
