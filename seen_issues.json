@@ -256,10 +256,20 @@
       "status": "spam",
       "url": "https://github.com/Raunaksplanet/My-CyberSecurity-Store/issues/11"
     },
+    "I_kwDOKALCgc8AAAABtSxnKA": {
+      "at": "2026-12-28T14:38:48Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/issues/62059"
+    },
     "I_kwDOKDT1Ss8AAAABi7l_vQ": {
       "at": "2026-11-27T03:17:44Z",
       "status": "spam",
       "url": "https://github.com/paritytech/polkadot-sdk/issues/14006"
+    },
+    "I_kwDOKlrpgM8AAAABtSwiaw": {
+      "at": "2026-12-28T14:38:48Z",
+      "status": "queued",
+      "url": "https://github.com/crewAIInc/crewAI/issues/11642"
     },
     "I_kwDOKu2F588AAAABs6OKIQ": {
       "at": "2026-12-27T11:40:40Z",
@@ -6796,11 +6806,6 @@
       "status": "sent",
       "url": "https://www.freelancer.com/projects/ai-hw-sw/GPU-Infrastructure-Specialist-Required-40625761"
     },
-    "fl:40837187": {
-      "at": "2026-11-26T14:28:46Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/automation/Automation-Engineer-SDET-Test-Plan"
-    },
     "fl:40837257": {
       "at": "2026-11-26T15:29:19Z",
       "status": "sent",
@@ -7900,6 +7905,11 @@
       "at": "2026-12-28T11:50:54Z",
       "status": "sent",
       "url": "https://www.freelancer.com/projects/ai-agent-swarms/Claude-Code-Codex-Agentic-Setup"
+    },
+    "fl:40887101": {
+      "at": "2026-12-28T14:38:53Z",
+      "status": "sent",
+      "url": "https://www.freelancer.com/projects/deep-learning/One-Month-Engineering-Training"
     },
     "st:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": {
       "at": "2026-12-24T11:29:30Z",
