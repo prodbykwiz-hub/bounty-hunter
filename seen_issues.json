@@ -91,6 +91,11 @@
       "status": "queued",
       "url": "https://github.com/gbdev/homebrewhub/issues/133"
     },
+    "I_kwDOCq3P9M8AAAABtII9PQ": {
+      "at": "2026-12-28T04:28:09Z",
+      "status": "queued",
+      "url": "https://github.com/hummingbot/hummingbot/issues/8687"
+    },
     "I_kwDOD9docc8AAAABkydiYw": {
       "at": "2026-12-03T08:21:12Z",
       "status": "spam",
@@ -3135,6 +3140,11 @@
       "at": "2026-12-28T02:25:59Z",
       "status": "queued",
       "url": "https://github.com/sybil-solutions/local-ai-registry/issues/814"
+    },
+    "I_kwDOUE51Ls8AAAABtII-YQ": {
+      "at": "2026-12-28T04:28:09Z",
+      "status": "queued",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/815"
     },
     "I_kwDOUFNf2M8AAAABrVjcoA": {
       "at": "2026-12-23T02:16:24Z",
@@ -6580,16 +6590,6 @@
       "at": "2026-12-26T08:28:26Z",
       "status": "sent",
       "url": "https://www.freelancer.com/projects/ai-hw-sw/GPU-Infrastructure-Specialist-Required-40625761"
-    },
-    "fl:40836294": {
-      "at": "2026-11-26T04:22:24Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/audit/Software-Auditoria-Input"
-    },
-    "fl:40836299": {
-      "at": "2026-11-26T04:22:23Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/bitcoin/Batch-Bitcoin-RETURN-Timestamping"
     },
     "fl:40836414": {
       "at": "2026-11-26T05:38:00Z",
