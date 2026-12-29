@@ -276,6 +276,11 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/issues/62059"
     },
+    "I_kwDOKFU0lc8AAAABtjaKXA": {
+      "at": "2026-12-29T06:40:39Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langgraph/issues/10354"
+    },
     "I_kwDOKlrpgM8AAAABtSwiaw": {
       "at": "2026-12-28T14:38:48Z",
       "status": "queued",
@@ -346,6 +351,11 @@
       "status": "queued",
       "url": "https://github.com/BasedHardware/omi/issues/31457"
     },
+    "I_kwDOMMa-Ps8AAAABtjaHVw": {
+      "at": "2026-12-29T06:40:39Z",
+      "status": "queued",
+      "url": "https://github.com/pydantic/pydantic-ai/issues/20766"
+    },
     "I_kwDONIn9t88AAAABs_pvUA": {
       "at": "2026-12-27T18:02:39Z",
       "status": "queued",
@@ -395,6 +405,11 @@
       "at": "2026-12-05T09:31:16Z",
       "status": "spam",
       "url": "https://github.com/paraloom-labs/paraloom-core/issues/1782"
+    },
+    "I_kwDOONlGNs8AAAABr3Tjfw": {
+      "at": "2026-12-29T06:40:39Z",
+      "status": "queued",
+      "url": "https://github.com/hanzoai/mcp/issues/121"
     },
     "I_kwDOOmLn088AAAABs64j-A": {
       "at": "2026-12-27T12:26:32Z",
@@ -6960,11 +6975,6 @@
       "at": "2026-12-26T08:28:26Z",
       "status": "sent",
       "url": "https://www.freelancer.com/projects/ai-hw-sw/GPU-Infrastructure-Specialist-Required-40625761"
-    },
-    "fl:40838229": {
-      "at": "2026-11-27T06:35:40Z",
-      "status": "sent",
-      "url": "https://www.freelancer.com/projects/cryptocurrency/Automated-Cryptocurrency-Trading-Bot"
     },
     "fl:40838334": {
       "at": "2026-11-27T08:05:21Z",
