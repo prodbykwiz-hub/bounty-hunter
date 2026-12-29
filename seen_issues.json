@@ -266,11 +266,6 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/issues/62059"
     },
-    "I_kwDOKDT1Ss8AAAABi7l_vQ": {
-      "at": "2026-11-27T03:17:44Z",
-      "status": "spam",
-      "url": "https://github.com/paritytech/polkadot-sdk/issues/14006"
-    },
     "I_kwDOKlrpgM8AAAABtSwiaw": {
       "at": "2026-12-28T14:38:48Z",
       "status": "queued",
@@ -305,6 +300,11 @@
       "at": "2026-12-28T06:30:24Z",
       "status": "queued",
       "url": "https://github.com/CapSoftware/Cap/issues/6542"
+    },
+    "I_kwDOKu2F588AAAABtgmOEg": {
+      "at": "2026-12-29T03:22:30Z",
+      "status": "queued",
+      "url": "https://github.com/CapSoftware/Cap/issues/6570"
     },
     "I_kwDOLPS7v88AAAABkzNR6Q": {
       "at": "2026-12-03T09:06:26Z",
