@@ -231,6 +231,11 @@
       "status": "queued",
       "url": "https://github.com/langflow-ai/langflow/issues/17344"
     },
+    "I_kwDOIWuq588AAAABt8sz-A": {
+      "at": "2026-12-30T06:21:59Z",
+      "status": "queued",
+      "url": "https://github.com/run-llama/llama_index/issues/25232"
+    },
     "I_kwDOJ5pBrs8AAAABrVuWIg": {
       "at": "2026-12-23T02:16:24Z",
       "status": "queued",
@@ -460,6 +465,11 @@
       "at": "2026-12-30T04:50:04Z",
       "status": "queued",
       "url": "https://github.com/hanzoai/mcp/issues/133"
+    },
+    "I_kwDOOSaYQ88AAAABt8ssMQ": {
+      "at": "2026-12-30T06:21:59Z",
+      "status": "queued",
+      "url": "https://github.com/google/adk-python/issues/9068"
     },
     "I_kwDOOmLn088AAAABs64j-A": {
       "at": "2026-12-27T12:26:32Z",
@@ -7035,6 +7045,11 @@
       "at": "2026-12-30T05:20:37Z",
       "status": "spam",
       "url": "https://github.com/gundarev/BountyScout/issues/26"
+    },
+    "I_kwDOWmI62c8AAAABt8mngQ": {
+      "at": "2026-12-30T06:21:54Z",
+      "status": "spam",
+      "url": "https://github.com/gundarev/BountyScout/issues/27"
     },
     "I_kwDOWmI62c8AAAABtm_yYA": {
       "at": "2026-12-29T10:14:09Z",
