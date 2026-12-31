@@ -106,6 +106,11 @@
       "status": "queued",
       "url": "https://github.com/urllib3/urllib3/issues/5552"
     },
+    "I_kwDOAFB9Ds8AAAABufnOqg": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/spesmilo/electrum/issues/11446"
+    },
     "I_kwDOAOaKzM8AAAABuZhujw": {
       "at": "2026-12-31T11:22:00Z",
       "status": "queued",
@@ -201,6 +206,11 @@
       "status": "spam",
       "url": "https://github.com/paraspell/xcm-tools/issues/2807"
     },
+    "I_kwDOHAEE0s8AAAABufonAg": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/teamhanko/hanko/issues/3230"
+    },
     "I_kwDOHSAURs8AAAABtYwJcQ": {
       "at": "2026-12-28T19:29:11Z",
       "status": "queued",
@@ -230,6 +240,11 @@
       "at": "2026-12-28T10:04:14Z",
       "status": "queued",
       "url": "https://github.com/keephq/keep/issues/7087"
+    },
+    "I_kwDOI50pMM8AAAABufo7Yw": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/keephq/keep/issues/7098"
     },
     "I_kwDOI7jmA88AAAABsNv-iA": {
       "at": "2026-12-25T03:29:28Z",
@@ -391,6 +406,16 @@
       "status": "spam",
       "url": "https://github.com/Gero-Labs/gerowallet/issues/1883"
     },
+    "I_kwDOLZTCGs8AAAABufpfng": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/Skyvern-AI/skyvern/issues/10524"
+    },
+    "I_kwDOLfngD88AAAABufoIWA": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/Canner/WrenAI/issues/2994"
+    },
     "I_kwDOLkKqys8AAAABrcPmsQ": {
       "at": "2026-12-23T08:36:41Z",
       "status": "queued",
@@ -426,6 +451,11 @@
       "status": "queued",
       "url": "https://github.com/pydantic/pydantic-ai/issues/20766"
     },
+    "I_kwDOMiLLU88AAAABufokcw": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/pocket-id/pocket-id/issues/2089"
+    },
     "I_kwDONIn9t88AAAABs_pvUA": {
       "at": "2026-12-27T18:02:39Z",
       "status": "queued",
@@ -450,6 +480,11 @@
       "at": "2026-12-31T07:02:06Z",
       "status": "queued",
       "url": "https://github.com/browser-use/browser-use/issues/6907"
+    },
+    "I_kwDONN02As8AAAABufoKww": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/ag2ai/ag2/issues/3985"
     },
     "I_kwDONfF0is8AAAABs2xfvA": {
       "at": "2026-12-27T06:50:55Z",
@@ -500,6 +535,11 @@
       "at": "2026-12-05T09:31:16Z",
       "status": "spam",
       "url": "https://github.com/paraloom-labs/paraloom-core/issues/1782"
+    },
+    "I_kwDOOLDdQM8AAAABufoFvg": {
+      "at": "2026-12-31T17:43:06Z",
+      "status": "queued",
+      "url": "https://github.com/maximhq/bifrost/issues/11859"
     },
     "I_kwDOONlGNs8AAAABr3Tjfw": {
       "at": "2026-12-29T06:40:39Z",
@@ -2341,11 +2381,6 @@
       "status": "spam",
       "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1822"
     },
-    "I_kwDOSmCMss8AAAABjkS63A": {
-      "at": "2026-11-29T17:36:08Z",
-      "status": "spam",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1818"
-    },
     "I_kwDOSmCMss8AAAABjoFL-w": {
       "at": "2026-11-29T23:53:07Z",
       "status": "spam",
@@ -3825,11 +3860,6 @@
       "at": "2026-11-30T21:04:43Z",
       "status": "spam",
       "url": "https://github.com/Rohank143/BountyScout/issues/164"
-    },
-    "I_kwDOVUYmlM8AAAABjkUFwA": {
-      "at": "2026-11-29T17:36:08Z",
-      "status": "spam",
-      "url": "https://github.com/Rohank143/BountyScout/issues/161"
     },
     "I_kwDOVUYmlM8AAAABjoG-0w": {
       "at": "2026-11-29T23:53:07Z",
