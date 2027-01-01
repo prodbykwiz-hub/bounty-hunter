@@ -31,6 +31,12 @@ esc = html.escape
 
 MAINTAINER_ROLES = frozenset({"OWNER", "MEMBER", "COLLABORATOR"})
 WATCH_GIVE_UP_DAYS = 14
+# Отклик без ответа держит место в очереди столько; следим за ним дальше до WATCH_GIVE_UP_DAYS.
+SLOT_HOLD = timedelta(days=3)
+# Баунти разбирают за часы: стоявшую в очереди дольше задачу не берём.
+QUEUE_TTL = timedelta(hours=48)
+DRAFT_RETRY_AFTER = timedelta(hours=1)
+DRAFT_MAX_FAILURES = 3
 # Черновик отклика на заказ, который не отправили за двое суток, уже не нужен: на заказе десятки ставок.
 GIG_DRAFT_TTL = timedelta(hours=48)
 
@@ -57,6 +63,13 @@ def clean_draft(text: str) -> str:
             # Первая строка блока — пусто или тег языка ("text"), её выкидываем.
             text = rest if " " not in first.strip() else text[3:-3]
     return text.strip()
+
+
+def _older(stamp: str, age: timedelta, now: datetime) -> bool:
+    try:
+        return now - datetime.fromisoformat(stamp.replace("Z", "+00:00")) >= age
+    except ValueError:
+        return True
 
 
 def issue_link(task: Task) -> str:
@@ -241,6 +254,11 @@ class App:
         try:
             draft = self.gemini.text(system, prompt)
         except GeminiError as exc:
+            task.draft_failures += 1
+            if self.cfg.auto_mode and task.draft_failures >= DRAFT_MAX_FAILURES:
+                self._drop(task, f"⚠️ {issue_link(task)}: {task.draft_failures} раза не смог написать ответ, "
+                                 f"снимаю: <code>{esc(str(exc)[:300])}</code>")
+                return
             task.stage = DRAFTING
             msg_id = self.bot.send(
                 f"⚠️ не смог написать ответ для {issue_link(task)}: <code>{esc(str(exc)[:300])}</code>",
@@ -251,6 +269,11 @@ class App:
             return
         self._count_text()
         task.draft = clean_draft(draft)
+        task.draft_failures = 0
+        if task.draft.strip(" .").upper() == "SKIP":
+            # Модель видит, что задача не по силам или денег никто не предлагает: не отправляем.
+            self._drop(task, f"✋ не беру {issue_link(task)}: нужно то, чего нет, или это не предложение оплаты")
+            return
         task.stage = AWAITING_POST
         if self.cfg.auto_mode:
             self.store.put(task)
@@ -465,6 +488,41 @@ class App:
             self.store.save()
         return self.cfg.auto_max_offers_per_day - self.store.stats.get("auto_offers_today", 0)
 
+    def _busy(self, now: datetime) -> int:
+        """Занятые места. Заказы ждут человека, а молчащие отклики не должны останавливать очередь."""
+        return sum(task.kind == "issue" and not (task.stage == POSTED and _older(task.posted_at, SLOT_HOLD, now))
+                   for task in self.store.by_stage(*ACTIVE_STAGES))
+
+    def retry_drafts(self, now: datetime | None = None) -> None:
+        """Сорвавшиеся черновики повторяет сам: в автоматическом режиме кнопку «ещё раз» никто не жмёт."""
+        if not self.cfg.auto_mode:
+            return
+        now = now or datetime.now(timezone.utc)
+        for task in self.store.by_stage(DRAFTING, AWAITING_POST):
+            if task.kind != "issue" or not _older(task.updated_at, DRAFT_RETRY_AFTER, now):
+                continue
+            if task.stage == AWAITING_POST:
+                # Не повторяем: GitHub мог принять комментарий, а ответ потеряться, выйдет дубль.
+                self._drop(task, f"⚠️ {issue_link(task)}: ответ не отправился, снимаю задачу")
+                continue
+            issue = self.gh.issue(task.key)
+            # Мейнтейнер уже говорит с нами — чужие заявки не повод замолчать.
+            if issue is None or issue["state"] != "OPEN" or (task.draft_mode == "offer" and self._taken(issue)):
+                self._drop(task, f"🔒 {issue_link(task)} закрыт или уже занят, снимаю задачу")
+            else:
+                self.write_draft(task, issue)
+
+    def _taken(self, issue: dict[str, Any]) -> str:
+        """Почему откликаться поздно, или пустая строка."""
+        if issue["state"] != "OPEN":
+            return "закрыт"
+        if issue["assignees"]:
+            return "уже назначен"
+        if issue["open_prs"]:
+            return f"уже есть открытый PR {issue['open_prs'][0]}"
+        others = prompts.claimants(issue, self.cfg.github_user)
+        return f"уже вызвались {', '.join(others)}" if others else ""
+
     def auto_pick(self, now: datetime | None = None) -> int:
         """Берёт новые задачи из очереди сканера (seen_issues.json). Возвращает, сколько взял."""
         if not self.cfg.auto_mode or not self.cfg.scan_repo:
@@ -479,13 +537,12 @@ class App:
         entries = self.gh.seen_entries(self.cfg.scan_repo, "seen_issues.json")
         fresh = sorted(
             ((v.get("at", ""), k) for k, v in entries.items()
-             if v.get("status") in ("sent", "queued") and str(v.get("at", "")) > self.store.auto_cursor
-             and not gigs.is_gig_key(k)),
+             if v.get("status") == "offer" and str(v.get("at", "")) > self.store.auto_cursor
+             and not _older(str(v.get("at", "")), QUEUE_TTL, now)),
         )
         taken = 0
         for at, key in fresh:
-            active = len(self.store.by_stage(*ACTIVE_STAGES))
-            if self._auto_quota_left(now) <= 0 or active >= self.cfg.auto_max_active:
+            if self._auto_quota_left(now) <= 0 or self._busy(now) >= self.cfg.auto_max_active:
                 break  # курсор не двигаем: эти задачи возьмём, когда освободится место
             self.store.auto_cursor = at
             self.store.save()
@@ -498,15 +555,12 @@ class App:
         if self.store.get(key):
             return False
         issue = self.gh.issue(key)
-        if issue is None or issue["state"] != "OPEN":
+        if issue is None:
             return False
         label = f"{issue['repo']}#{issue['number']}"
-        if issue["assignees"]:
-            log.info("Авто: %s уже назначен, пропускаю", label)
-            return False
-        others = prompts.claimants(issue, self.cfg.github_user)
-        if others:
-            log.info("Авто: в %s уже вызвались %s, пропускаю", label, ", ".join(others))
+        taken = self._taken(issue)
+        if taken:
+            log.info("Авто: %s %s, пропускаю", label, taken)
             return False
         policy = self.gh.ai_policy(issue["repo"])
         if policy:
@@ -581,6 +635,7 @@ class App:
     def watch(self) -> None:
         self.expire_gig_drafts()
         try:
+            self.retry_drafts()
             self.auto_pick()
         except (GhError, TelegramError, ValueError) as exc:
             log.warning("Авто: очередь сканера не прочитана: %s", exc)

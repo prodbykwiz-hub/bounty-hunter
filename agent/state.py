@@ -38,6 +38,7 @@ class Task:
     # "issue" — задача на GitHub, "gig" — заказ Freelancer/Superteam (только черновик отклика).
     kind: str = "issue"
     draft: str = ""
+    draft_failures: int = 0
     # "offer" — первое предложение взять задачу, "reply" — ответ на вопрос мейнтейнера.
     draft_mode: str = "offer"
     reply_to_comment: str = ""

@@ -57,7 +57,7 @@ def build(tasks: list[Task], stats: dict[str, int], scan: dict[str, int] | None,
         failed = f", с ошибкой {scan['failed']}" if scan.get("failed") else ""
         lines.append(f"• сканер: {scan['total']} запусков{failed}")
     if seen is not None:
-        sent, queued = seen.get("sent", 0), seen.get("queued", 0)
+        sent, queued = seen.get("sent", 0), seen.get("offer", 0)
         lines.append(f"• разобрано issues: {sum(seen.values())}, прислано карточек: {sent}"
                      + (f", в очередь агенту: {queued}" if queued else ""))
 

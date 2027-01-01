@@ -64,6 +64,11 @@ SEARCH_TERMS: tuple[str, ...] = (
     "bounty in:title",
 )
 BOUNTY_PLATFORMS_RE = re.compile(r"\b(?:algora|opire)\b", re.IGNORECASE)
+# Метку bounty часто ставит шаблон issue, поэтому «прошу открыть баунти» отсекаем и по заголовку.
+PROPOSAL_RE = re.compile(
+    r"\bbounty[\s\]:\[(-]*(?:proposal|claim|request|suggestion)\b|\bpropos(?:al|ing)\b|\bopen\s+a\b.*\bbounty\b",
+    re.IGNORECASE)
+MAINTAINER_ROLES = frozenset({"OWNER", "MEMBER", "COLLABORATOR"})
 TITLE_BOUNTY_RE = re.compile(r"\$\s?\d.*\bbounty\b|\bbounty\b.*\$\s?\d", re.IGNORECASE)
 
 # ---------------------------------------------------------------- anti-spam
@@ -260,7 +265,7 @@ class Config:
     superteam_category: str = "All"
     freelancer_jobs: tuple[int, ...] = gigs.FREELANCER_DEFAULT_JOBS
     gig_max_per_run: int = 10
-    # Автоматический режим агента: карточки issues не шлём, а ставим в очередь (status "queued").
+    # Автоматический режим агента: карточки issues не шлём, а ставим в очередь (status "offer").
     auto_mode: bool = False
 
     @classmethod
@@ -439,6 +444,7 @@ class Candidate:
     comments_count: int
     created_at: datetime
     author_is_bot: bool = False
+    association: str = "NONE"  # роль автора issue в репозитории: платить может только мейнтейнер
     repo_info: RepoInfo | None = None
     competitors: int = 0
     reward: float | None = None
@@ -463,6 +469,7 @@ class Candidate:
             comments_count=int(item.get("comments") or 0),
             created_at=parse_github_time(item["created_at"]),
             author_is_bot=user.get("type") == "Bot" or (user.get("login") or "").endswith("[bot]"),
+            association=item.get("author_association") or "NONE",
         )
 
     @classmethod
@@ -556,14 +563,18 @@ def repo_spam_reason(candidate: Candidate, info: RepoInfo | None, cfg: Config) -
 
 
 def has_bounty_signal(candidate: Candidate) -> bool:
-    """Сумма засчитывается, только если рядом есть признак настоящего баунти."""
+    """Деньги предлагает тот, кто может заплатить, а не посторонний, который сам их просит.
+
+    На 01.01.2027 176 из 181 живых задач в очереди были чужими просьбами «заплатите мне $50».
+    """
     if candidate.platform_reward is not None:
         return True
-    if any("bounty" in label.lower() for label in candidate.labels):
+    if any(BOUNTY_PLATFORMS_RE.search(body) and extract_reward(strip_code(body)) for body in candidate.bot_comments):
         return True
-    if candidate.bot_comments and any(BOUNTY_PLATFORMS_RE.search(body) for body in candidate.bot_comments):
-        return True
-    return bool(BOUNTY_PLATFORMS_RE.search(candidate.body) or TITLE_BOUNTY_RE.search(candidate.title))
+    labelled = any("bounty" in label.lower() for label in candidate.labels)
+    if candidate.association in MAINTAINER_ROLES:
+        return labelled or bool(TITLE_BOUNTY_RE.search(candidate.title))
+    return labelled and not PROPOSAL_RE.search(candidate.title)
 
 
 # ---------------------------------------------------------------- platforms
@@ -1075,7 +1086,7 @@ def filter_candidates(gh: GitHubClient, cfg: Config, seen: SeenStore,
             log.info("ПРОПУСК %s — награда %s меньше $%d", cand.url, format_reward(cand.reward), cfg.min_reward)
             continue
         if not has_bounty_signal(cand):
-            log.info("ПРОПУСК %s — сумма есть, но нет признаков баунти", cand.url)
+            log.info("ПРОПУСК %s — сумма есть, но платить предлагает не мейнтейнер", cand.url)
             continue
 
         if cand.competitors > cfg.competition_threshold and cfg.skip_high_competition:
@@ -1112,7 +1123,8 @@ def notify(cfg: Config, seen: SeenStore, candidates: list[Candidate]) -> int:
         # Агент сам заберёт задачи из seen_issues.json и пришлёт уведомление, когда откликнется.
         for cand in candidates:
             if not cfg.dry_run:
-                seen.add(cand.key, "queued", cand.url)
+                # Не "queued": под тем статусом лежат сотни чужих просьб, отобранных старым фильтром.
+                seen.add(cand.key, "offer", cand.url)
             log.info("В очередь агенту: %s", cand.url)
         return len(candidates)
 

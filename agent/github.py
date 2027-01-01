@@ -34,6 +34,9 @@ query($id: ID!) {
       comments(last: 40) {
         nodes { databaseId body createdAt authorAssociation author { __typename login } }
       }
+      timelineItems(itemTypes: [CROSS_REFERENCED_EVENT], last: 40) {
+        nodes { ... on CrossReferencedEvent { source { ... on PullRequest { url state } } } }
+      }
     }
   }
 }
@@ -202,6 +205,12 @@ class GitHub:
             "author": (node.get("author") or {}).get("login") or "",
             "assignees": [a["login"] for a in node["assignees"]["nodes"]],
             "labels": [label["name"] for label in node["labels"]["nodes"]],
+            "open_prs": [
+                source["url"]
+                for source in ((e or {}).get("source") or {}
+                               for e in (node.get("timelineItems") or {}).get("nodes") or [])
+                if source.get("state") == "OPEN"
+            ],
             "comments": [
                 {
                     "id": c["databaseId"],
